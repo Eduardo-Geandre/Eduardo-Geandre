@@ -1,7 +1,8 @@
 ### Seja Bem Vindo 👋
 
 <h1 align="center">Bem vindo!</h1>
-<p align="justify">Meu nome é Eduardo :) tenho 18 anos estou estudadando  Desenvolvimentos de sistemas na Universidade Positivo.
+<p align="justify">Meu nome é Eduardo :) tenho 22 anos 
+  
 <p align="justify">Analista de sistemas</p>
 
 <div align="center">
